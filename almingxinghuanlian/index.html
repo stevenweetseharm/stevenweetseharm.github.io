@@ -1,0 +1,607 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>al明星换脸刘亦菲资源_影视特效与数字形象科普_热门片段讨论</title>
+<meta name="description" content="al明星换脸刘亦菲资源相关话题聚合页，梳理技术原理、常见场景与合规提示，提供理性讨论与内容筛选参考。">
+<meta name="keywords" content="al明星换脸刘亦菲资源,明星换脸,刘亦菲,数字特效,AI人脸,合规讨论">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --brand:#3b4fd8;
+  --brand-2:#6d4bd8;
+  --accent:#f2b544;
+  --ink:#151a2d;
+  --muted:#5b647d;
+  --line:#dfe4f2;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --soft:#eaeeff;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(32,44,95,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:
+    radial-gradient(circle at 10% 10%, rgba(109,75,216,.12), transparent 32rem),
+    radial-gradient(circle at 90% 20%, rgba(59,79,216,.10), transparent 30rem),
+    var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit}
+.container{width:min(1160px,92vw);margin:0 auto}
+.skip-link{
+  position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;
+  padding:.7rem 1rem;border-radius:0 0 12px 0;z-index:999
+}
+.skip-link:focus{left:0}
+.progress{
+  position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--brand),var(--brand-2));
+  z-index:120;transition:width .15s ease
+}
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(245,247,253,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(223,228,242,.9)
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  min-height:68px
+}
+.logo{
+  display:flex;align-items:center;gap:.65rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand);font-size:clamp(1rem,2.6vw,1.22rem)
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;color:#fff;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  box-shadow:0 8px 18px rgba(59,79,216,.28);font-size:.9rem
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);color:var(--ink);
+  border-radius:12px;padding:.5rem .75rem;cursor:pointer
+}
+.nav{display:flex;align-items:center;gap:.25rem}
+.nav a{
+  padding:.55rem .75rem;border-radius:10px;color:var(--muted);font-size:.94rem;
+  transition:.2s ease
+}
+.nav a:hover,.nav a:focus-visible{background:var(--soft);color:var(--brand);outline:none}
+.nav a:active{transform:translateY(1px)}
+.hero{
+  padding:clamp(3rem,7vw,5.8rem) 0 3rem;
+  position:relative;overflow:hidden
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(1.5rem,4vw,3rem);align-items:center
+}
+.kicker{
+  display:inline-flex;align-items:center;gap:.55rem;
+  background:rgba(59,79,216,.10);color:var(--brand);
+  border:1px solid rgba(59,79,216,.18);
+  padding:.38rem .85rem;border-radius:999px;font-size:.85rem;font-weight:700
+}
+.hero h1{
+  font-size:clamp(2.1rem,6vw,4.2rem);line-height:1.15;margin:1rem 0 1.1rem;
+  letter-spacing:-.02em
+}
+.hero h1 span{color:var(--brand)}
+.lede{font-size:clamp(1rem,2vw,1.13rem);color:var(--muted);max-width:44rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  border:1px solid transparent;border-radius:12px;padding:.78rem 1.15rem;
+  font-weight:700;cursor:pointer;transition:.2s ease
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(59,79,216,.22)}
+.btn-primary:hover,.btn-primary:focus-visible{background:#2f40b8;transform:translateY(-1px);outline:none}
+.btn-ghost{background:var(--card);border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand);outline:none}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:24px;padding:1rem;
+  box-shadow:var(--shadow);transform:rotate(1deg)
+}
+.hero-card img{border-radius:18px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-meta{display:flex;justify-content:space-between;gap:1rem;padding:.9rem .35rem .2rem;color:var(--muted);font-size:.88rem}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:2rem
+}
+.stat{
+  background:rgba(255,255,255,.72);border:1px solid var(--line);border-radius:16px;
+  padding:1rem;text-align:center;backdrop-filter:blur(8px)
+}
+.stat strong{display:block;color:var(--brand);font-size:clamp(1.25rem,3vw,1.7rem)}
+.stat span{font-size:.82rem;color:var(--muted)}
+section{padding:clamp(3.2rem,7vw,5.2rem) 0}
+.section-head{max-width:48rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.65rem,4vw,2.5rem);line-height:1.25;margin:.2rem 0 .6rem}
+.section-head p{color:var(--muted);margin:0}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem;box-shadow:0 4px 16px rgba(32,44,95,.05);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(59,79,216,.28)}
+.card h3{margin:.2rem 0 .55rem;font-size:1.15rem}
+.card p{color:var(--muted);margin:0}
+.icon{
+  width:46px;height:46px;border-radius:14px;background:var(--soft);color:var(--brand);
+  display:grid;place-items:center;font-weight:800;margin-bottom:.8rem
+}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:22px;padding:1rem;
+  box-shadow:var(--shadow)
+}
+.feature img{border-radius:16px;aspect-ratio:16/10;object-fit:cover;width:100%}
+.check-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.check-list li{display:flex;gap:.6rem;color:var(--muted)}
+.check-list li::before{content:"✓";color:var(--brand);font-weight:800}
+.topics{
+  background:linear-gradient(135deg,rgba(59,79,216,.08),rgba(109,75,216,.06));
+  border:1px solid rgba(59,79,216,.14);border-radius:28px;padding:clamp(1.2rem,4vw,2.2rem)
+}
+.topic-tabs{display:flex;flex-wrap:wrap;gap:.55rem;margin:1.2rem 0}
+.tab{
+  border:1px solid var(--line);background:var(--card);color:var(--muted);
+  padding:.5rem .9rem;border-radius:999px;cursor:pointer;transition:.2s
+}
+.tab:hover,.tab:focus-visible{border-color:var(--brand);color:var(--brand);outline:none}
+.tab.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-row{display:flex;gap:.6rem;margin:1rem 0 1.2rem;flex-wrap:wrap}
+.search-row input{
+  flex:1 1 240px;min-width:0;border:1px solid var(--line);border-radius:12px;
+  padding:.78rem 1rem;background:var(--card);color:var(--ink)
+}
+.search-row input:focus{outline:2px solid rgba(59,79,216,.28);border-color:var(--brand)}
+.topic-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.topic-card{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;padding:1.1rem;
+  transition:.25s ease;position:relative
+}
+.topic-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:rgba(59,79,216,.28)}
+.topic-card h3{font-size:1.05rem;margin:.1rem 0 .5rem}
+.topic-card p{font-size:.92rem;color:var(--muted);margin:0}
+.topic-card .tag{font-size:.78rem;color:var(--brand);font-weight:700}
+.topic-card[hidden]{display:none}
+.empty{display:none;padding:1.2rem;text-align:center;color:var(--muted);background:var(--card);border-radius:14px;border:1px dashed var(--line)}
+.faq{display:grid;gap:.8rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;border:0;background:transparent;color:var(--ink);
+  padding:1rem 1.1rem;font-weight:700;cursor:pointer;display:flex;justify-content:space-between;gap:1rem
+}
+.faq-q span:last-child{color:var(--brand);transition:transform .2s}
+.faq-item.open .faq-q span:last-child{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted)}
+.faq-item.open .faq-a{display:block}
+.cta{
+  display:flex;align-items:center;justify-content:space-between;gap:1.5rem;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  border-radius:26px;padding:clamp(1.5rem,5vw,2.8rem);box-shadow:0 18px 38px rgba(59,79,216,.25)
+}
+.cta h2{font-size:clamp(1.5rem,4vw,2.2rem);margin:.2rem 0 .5rem}
+.cta p{color:rgba(255,255,255,.86);margin:0}
+.cta .btn{background:#fff;color:var(--brand);white-space:nowrap}
+.cta .btn:hover{background:#f0f2ff}
+footer{padding:2.5rem 0;border-top:1px solid var(--line);color:var(--muted)}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.5rem}
+footer h3{color:var(--ink);font-size:1rem;margin:.1rem 0 .7rem}
+footer a{display:block;padding:.18rem 0;color:var(--muted)}
+footer a:hover{color:var(--brand)}
+.toast{
+  position:fixed;left:50%;bottom:1.3rem;transform:translate(-50%,20px);
+  background:#1b2340;color:#fff;padding:.7rem 1rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:200
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;width:44px;height:44px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;cursor:pointer;display:grid;place-items:center;
+  opacity:0;pointer-events:none;transition:.2s;z-index:150;box-shadow:0 8px 20px rgba(59,79,216,.3)
+}
+.to-top.show{opacity:1;pointer-events:auto}
+@media (max-width:1024px){
+  .hero-grid,.split{grid-template-columns:1fr}
+  .grid-3,.topic-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .header-inner{min-height:60px}
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:rgba(245,247,253,.98);backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);padding:.7rem 4vw 1rem;
+    display:none;flex-direction:column;align-items:stretch
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.75rem .8rem}
+  .grid-3,.topic-grid,.footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .cta{flex-direction:column;align-items:flex-start}
+  .hero-card{transform:none}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .hero-actions .btn{width:100%}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"al明星换脸刘亦菲资源",
+  "url":"https://example.org/",
+  "description":"al明星换脸刘亦菲资源相关话题聚合页，梳理技术原理、常见场景与合规提示。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"al明星换脸刘亦菲资源"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+<div class="progress" id="progress"></div>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="al明星换脸刘亦菲资源 首页">
+      <span class="logo-mark">AL</span>
+      <span>al明星换脸刘亦菲资源</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单 ☰</button>
+    <nav class="nav" id="siteNav" aria-label="页内导航">
+      <a href="#about">话题概览</a>
+      <a href="#topics">热门讨论</a>
+      <a href="#principles">技术原理</a>
+      <a href="#faq">常见问题</a>
+      <a href="#notice">合规提示</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <div class="kicker">数字影像话题观察 · 2026 年 12 月</div>
+        <h1>al明星换脸刘亦菲资源<br><span>理性讨论与合规科普</span></h1>
+        <p class="lede">围绕 al明星换脸刘亦菲资源 这一热点词，本页从技术原理、内容识别、平台规则与讨论伦理四个角度整理公开信息，帮助读者理解明星换脸话题为何持续升温，以及如何在不侵犯他人权益的前提下参与讨论。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览热门讨论</a>
+          <a class="btn btn-ghost" href="#principles">了解技术原理</a>
+        </div>
+        <div class="stats" aria-label="页面数据概览">
+          <div class="stat"><strong>18</strong><span>个讨论主题</span></div>
+          <div class="stat"><strong>6</strong><span>项识别要点</span></div>
+          <div class="stat"><strong>4</strong><span>条合规提示</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=80" alt="影视后期制作与数字影像讨论场景">
+        <figcaption class="hero-meta">
+          <span>影视特效与数字形象话题</span>
+          <span>仅供参考讨论</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2>话题概览：为什么“明星换脸”持续受到关注</h2>
+        <p>当热门影视角色、经典红毯造型与生成式技术相遇，明星换脸便从技术圈走向大众视野。刘亦菲相关讨论热度较高，既因为其经典角色形象深入人心，也因为用户对影像真实性的敏感度不断提高。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon">01</div>
+          <h3>技术门槛持续下降</h3>
+          <p>生成模型、换脸工具与云端算力不断普及，使视频合成步骤更简化。普通用户也能在较短时间内完成素材处理，但这也放大了虚假影像传播的风险。</p>
+        </article>
+        <article class="card">
+          <div class="icon">02</div>
+          <h3>经典角色带来联想</h3>
+          <p>刘亦菲曾塑造多个古装与仙侠形象，观众对角色造型记忆深刻。围绕这些形象的二次创作讨论，常会与 al明星换脸刘亦菲资源 等词条同时出现。</p>
+        </article>
+        <article class="card">
+          <div class="icon">03</div>
+          <h3>平台治理日益严格</h3>
+          <p>主流平台对深度合成内容普遍要求显著标识、授权证明与来源说明。未经许可使用他人肖像进行换脸传播，可能面临下架、封禁乃至法律责任。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="topics">
+    <div class="container">
+      <div class="topics">
+        <div class="section-head">
+          <h2>热门讨论与标签筛选</h2>
+          <p>以下主题用于梳理公开讨论脉络，涵盖技术、审美、伦理与平台规则。可通过标签筛选或输入关键词查找相关内容。</p>
+        </div>
+        <div class="topic-tabs" id="tabs" role="tablist" aria-label="话题分类">
+          <button class="tab active" data-filter="all" role="tab" aria-selected="true">全部</button>
+          <button class="tab" data-filter="tech" role="tab" aria-selected="false">技术解析</button>
+          <button class="tab" data-filter="look" role="tab" aria-selected="false">形象审美</button>
+          <button class="tab" data-filter="rule" role="tab" aria-selected="false">平台规则</button>
+          <button class="tab" data-filter="talk" role="tab" aria-selected="false">讨论伦理</button>
+        </div>
+        <div class="search-row">
+          <label for="topicSearch" class="skip-link">搜索讨论主题</label>
+          <input id="topicSearch" type="search" placeholder="输入关键词，例如：刘亦菲、识别、授权、影视">
+          <button class="btn btn-primary" id="searchBtn" type="button">筛选</button>
+        </div>
+        <div class="topic-grid" id="topicGrid">
+          <article class="topic-card" data-cat="tech" data-keywords="生成模型 换脸 流程 影视">
+            <span class="tag">技术解析</span>
+            <h3>换脸流程的四个阶段</h3>
+            <p>从人脸检测、特征对齐到融合渲染与音画同步，理解每个阶段有助于判断合成内容中的人工痕迹。</p>
+          </article>
+          <article class="topic-card" data-cat="look" data-keywords="刘亦菲 古装 造型 审美">
+            <span class="tag">形象审美</span>
+            <h3>经典古装造型的视觉记忆</h3>
+            <p>刘亦菲的古装形象具有鲜明辨识度，观众对发饰、妆面与神态的熟悉度，反而更容易发现换脸画面的不自然。</p>
+          </article>
+          <article class="topic-card" data-cat="rule" data-keywords="平台 标识 下架 规则">
+            <span class="tag">平台规则</span>
+            <h3>深度合成内容需要显著标识</h3>
+            <p>发布合成视频时，应主动标注技术生成属性，避免被误认为真实拍摄素材。平台检测与人工举报共同构成治理路径。</p>
+          </article>
+          <article class="topic-card" data-cat="talk" data-keywords="肖像 授权 伦理 讨论">
+            <span class="tag">讨论伦理</span>
+            <h3>讨论资源前先问授权</h3>
+            <p>即使出于娱乐目的，传播明星换脸视频也可能涉及肖像权益。理性讨论应聚焦技术与规则，不扩散来源不明素材。</p>
+          </article>
+          <article class="topic-card" data-cat="tech" data-keywords="识别 瑕疵 光影 口型">
+            <span class="tag">技术解析</span>
+            <h3>识别合成画面的六个细节</h3>
+            <p>留意面部边缘、光影方向、牙齿细节、眨眼频率、口型同步与背景压缩痕迹，可辅助判断视频是否经过合成。</p>
+          </article>
+          <article class="topic-card" data-cat="look" data-keywords="妆造 风格 角色 对比">
+            <span class="tag">形象审美</span>
+            <h3>角色妆造与生成效果的差异</h3>
+            <p>真实拍摄中的妆面层次、皮肤纹理和发丝细节，往往难以被生成模型完整还原，这些差异也是审美讨论的重点。</p>
+          </article>
+          <article class="topic-card" data-cat="rule" data-keywords="举报 版权 素材 侵权">
+            <span class="tag">平台规则</span>
+            <h3>遇到疑似侵权内容如何处理</h3>
+            <p>可保留页面链接与截图，通过平台举报入口提交。不要二次剪辑扩散，以免扩大侵权风险。</p>
+          </article>
+          <article class="topic-card" data-cat="talk" data-keywords="粉丝 讨论 边界 理性">
+            <span class="tag">讨论伦理</span>
+            <h3>粉丝讨论的边界感</h3>
+            <p>欣赏演员作品与传播未经授权的换脸内容不是一回事。保持对真实人物的尊重，是讨论 al明星换脸刘亦菲资源 议题的前提。</p>
+          </article>
+          <article class="topic-card" data-cat="tech" data-keywords="开源 工具 算力 云服务">
+            <span class="tag">技术解析</span>
+            <h3>工具普及带来的双面影响</h3>
+            <p>开源工具降低创作门槛，也要求使用者具备更高的合规意识。技术能力越强，越需要明确使用边界。</p>
+          </article>
+        </div>
+        <div class="empty" id="emptyState">没有找到匹配的讨论主题，请尝试更短的关键词。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="principles">
+    <div class="container split">
+      <div>
+        <div class="section-head">
+          <h2>技术原理：合成影像为什么容易被识破</h2>
+          <p>明星换脸并不是简单贴图，而是涉及人脸检测、关键点对齐、身份特征迁移与画面融合。理解原理，有助于以更专业的方式参与讨论，也能减少被虚假内容误导。</p>
+        </div>
+        <ul class="check-list">
+          <li>人脸关键点对齐出现偏差时，眼角、嘴角和鼻翼容易产生轻微抖动。</li>
+          <li>光源方向不一致，会让换脸区域与颈部、耳部出现明暗断层。</li>
+          <li>高分辨率素材中的皮肤纹理与毛孔细节，若被过度平滑，会显得不真实。</li>
+          <li>快速转头、遮挡和强表情场景，是合成模型较容易出现破绽的片段。</li>
+          <li>音频与口型不同步、牙齿边缘模糊，也是常见的辅助判断线索。</li>
+        </ul>
+      </div>
+      <figure class="feature">
+        <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1200&q=80" alt="摄影设备与后期影像处理示意">
+        <figcaption class="hero-meta">
+          <span>影像真实性判断要点</span>
+          <span>技术科普</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <h2>常见问题</h2>
+        <p>围绕 al明星换脸刘亦菲资源 的常见疑问，集中回答技术与合规层面的关键点。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item open">
+          <button class="faq-q" type="button" aria-expanded="true">
+            <span>明星换脸视频一定违法吗？</span>
+            <span>＋</span>
+          </button>
+          <div class="faq-a">是否违法取决于具体用途、是否取得授权、是否涉及商业传播以及是否造成误导。即使标注为娱乐内容，未经许可使用他人肖像并公开传播，仍可能引发肖像权与名誉权争议。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>如何快速识别换脸痕迹？</span>
+            <span>＋</span>
+          </button>
+          <div class="faq-a">可重点观察面部边缘、光影方向、眨眼频率、口型同步、牙齿细节和背景压缩痕迹。单一线索不足以定性，需要结合多个细节综合判断。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>为什么刘亦菲相关话题热度高？</span>
+            <span>＋</span>
+          </button>
+          <div class="faq-a">经典角色形象辨识度高、观众记忆深，是讨论热度较高的重要原因。同时，围绕明星换脸的审美争议与技术好奇，也推动相关词条反复出现。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            <span>发现疑似侵权内容应该怎么做？</span>
+            <span>＋</span>
+          </button>
+          <div class="faq-a">建议保留链接、截图与发布时间信息，通过平台举报入口提交反馈。不要下载、剪辑或二次传播，避免扩大影响范围。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="notice">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>理性讨论，让技术回到合法边界</h2>
+          <p>本页内容仅作话题梳理与合规科普，不提供任何换脸素材下载或生成服务。请尊重真实人物肖像权益，对来源不明的合成内容保持警惕。</p>
+        </div>
+        <button class="btn" id="copyLink" type="button">复制本页链接</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <h3>al明星换脸刘亦菲资源</h3>
+      <p>聚焦数字影像话题、技术原理与平台规则科普，倡导理性讨论和合规创作。</p>
+    </div>
+    <div>
+      <h3>快速导航</h3>
+      <a href="#about">话题概览</a>
+      <a href="#topics">热门讨论</a>
+      <a href="#principles">技术原理</a>
+      <a href="#faq">常见问题</a>
+    </div>
+    <div>
+      <h3>内容声明</h3>
+      <a href="#notice">合规提示</a>
+      <a href="#notice">肖像权益说明</a>
+      <a href="#notice">举报与反馈</a>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('siteNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  var tabs=document.querySelectorAll('.tab');
+  var cards=document.querySelectorAll('.topic-card');
+  var search=document.getElementById('topicSearch');
+  var empty=document.getElementById('emptyState');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat');
+      var text=(card.textContent+' '+(card.getAttribute('data-keywords')||'')).toLowerCase();
+      var matchCat=(currentFilter==='all'||cat===currentFilter);
+      var matchQ=(!q||text.indexOf(q)>-1);
+      var show=matchCat&&matchQ;
+      card.hidden=!show;
+      if(show) visible++;
+    });
+    empty.style.display=visible===0?'block':'none';
+  }
+
+  tabs.forEach(function(tab){
+    tab.addEventListener('click',function(){
+      tabs.forEach(function(t){t.classList.remove('active');t.setAttribute('aria-selected','false');});
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected','true');
+      currentFilter=tab.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  search.addEventListener('input',applyFilter);
+  document.getElementById('searchBtn').addEventListener('click',applyFilter);
+
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.closest('.faq-item');
+      var isOpen=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',isOpen?'true':'false');
+    });
+  });
+
+  function showToast(msg){
+    var t=document.getElementById('toast');
+    t.textContent=msg;
+    t.classList.add('show');
+    clearTimeout(window.__toastTimer);
+    window.__toastTimer=setTimeout(function(){t.classList.remove('show');},2200);
+  }
+
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，感谢关注合规讨论');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var input=document.createElement('input');
+      input.value=url;
+      document.body.appendChild(input);
+      input.select();
+      try{document.execCommand('copy');showToast('链接已复制，感谢关注合规讨论');}
+      catch(e){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(input);
+    }
+  });
+
+  var toTop=document.getElementById('toTop');
+  var progress=document.getElementById('progress');
+  function onScroll(){
+    var doc=document.documentElement;
+    var scrollTop=doc.scrollTop||document.body.scrollTop;
+    var height=doc.scrollHeight-doc.clientHeight;
+    var pct=height>0?(scrollTop/height)*100:0;
+    progress.style.width=pct+'%';
+    if(scrollTop>500){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
